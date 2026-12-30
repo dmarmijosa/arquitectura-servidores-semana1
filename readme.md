@@ -1,5 +1,10 @@
 # Employees API
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express 4](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)
+![TypeScript 5.6](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)
+![Jest 29](https://img.shields.io/badge/Jest-29-C21325?logo=jest&logoColor=white)
+
 API HTTP construida con Node.js, Express y TypeScript para gestionar empleados.
 
 ## Índice
